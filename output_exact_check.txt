@@ -1,0 +1,16 @@
+m=   64 k=3 T=I  exact orthogonal=True  max|s|=3  u*sqrt(m)=1.481481  bound=1.656250  holds=True
+m=   64 k=3 rand exact orthogonal=True  max|s|=3  u*sqrt(m)=1.471264  bound=1.656250  holds=True
+m=   64 k=3 rand exact orthogonal=True  max|s|=3  u*sqrt(m)=1.398601  bound=1.656250  holds=True
+m=   64 k=3 rand exact orthogonal=True  max|s|=3  u*sqrt(m)=1.415929  bound=1.656250  holds=True
+m=  256 k=4 T=I  exact orthogonal=True  max|s|=4  u*sqrt(m)=1.269841  bound=1.375000  holds=True
+m=  256 k=4 rand exact orthogonal=True  max|s|=2  u*sqrt(m)=1.158452  bound=1.250000  holds=True
+m=  256 k=4 rand exact orthogonal=True  max|s|=2  u*sqrt(m)=1.158452  bound=1.250000  holds=True
+m=  256 k=4 rand exact orthogonal=True  max|s|=2  u*sqrt(m)=1.158452  bound=1.250000  holds=True
+m=  256 k=6 T=I  exact orthogonal=True  max|s|=6  u*sqrt(m)=1.426467  bound=1.656250  holds=True
+m=  256 k=6 rand exact orthogonal=True  max|s|=6  u*sqrt(m)=1.382293  bound=1.656250  holds=True
+m=  256 k=6 rand exact orthogonal=True  max|s|=4  u*sqrt(m)=1.301388  bound=1.531250  holds=True
+m=  256 k=6 rand exact orthogonal=True  max|s|=6  u*sqrt(m)=1.421971  bound=1.656250  holds=True
+m= 1024 k=8 T=I  exact orthogonal=True  max|s|=8  u*sqrt(m)=1.259843  bound=1.375000  holds=True
+m= 1024 k=8 rand exact orthogonal=True  max|s|=6  u*sqrt(m)=1.198889  bound=1.312500  holds=True
+m= 1024 k=8 rand exact orthogonal=True  max|s|=6  u*sqrt(m)=1.200008  bound=1.312500  holds=True
+m= 1024 k=8 rand exact orthogonal=True  max|s|=6  u*sqrt(m)=1.192035  bound=1.312500  holds=True

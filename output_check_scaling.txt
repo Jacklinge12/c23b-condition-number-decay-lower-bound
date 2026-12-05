@@ -1,0 +1,10 @@
+Sylvester 8192  k= 16  T=I: max|s|= 16   random signs (best of 4):   6   Hoeffding sqrt(2k ln 4n^2)=24.9
+Sylvester 8192  k= 32  T=I: max|s|= 32   random signs (best of 4):  12   Hoeffding sqrt(2k ln 4n^2)=35.2
+Sylvester 8192  k= 45  T=I: max|s|= 45   random signs (best of 4):  19   Hoeffding sqrt(2k ln 4n^2)=41.8
+Sylvester 8192  k= 64  T=I: max|s|= 64   random signs (best of 4):  18   Hoeffding sqrt(2k ln 4n^2)=49.8
+Sylvester 8192  k= 90  T=I: max|s|= 90   random signs (best of 4):  22   Hoeffding sqrt(2k ln 4n^2)=59.1
+Paley I q=8191  k= 16  T=I: max|s|= 16   random signs (best of 4):  16   Hoeffding sqrt(2k ln 4n^2)=24.9
+Paley I q=8191  k= 32  T=I: max|s|= 32   random signs (best of 4):  28   Hoeffding sqrt(2k ln 4n^2)=35.2
+Paley I q=8191  k= 45  T=I: max|s|= 45   random signs (best of 4):  35   Hoeffding sqrt(2k ln 4n^2)=41.8
+Paley I q=8191  k= 64  T=I: max|s|= 64   random signs (best of 4):  44   Hoeffding sqrt(2k ln 4n^2)=49.8
+Paley I q=8191  k= 90  T=I: max|s|= 90   random signs (best of 4):  52   Hoeffding sqrt(2k ln 4n^2)=59.1

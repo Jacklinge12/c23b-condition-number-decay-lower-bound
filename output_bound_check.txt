@@ -1,0 +1,17 @@
+exponents: beta ~ n^-10/23 (second term n^-17/23), ue ~ n^-5/23 (ln n)^3/4; 5/23 - 17/92 = 3/92 > 0  OK
+N0 (k <= sqrt(n)/2) = 5.95143e+9;  N1 = 10^14 with ueB(N1) = 0.343033
+explicit constant: kappa(n) - 1 <= 85.318419 * n^(-5/23) (ln n)^(3/4) for all n >= N1
+ueB(n) strictly decreasing on a 0.1-decade grid from N1 to N1*10^400: OK
+unsimplified chain <= C n^(-5/23)(ln n)^(3/4) at 401 points up to 10^414 (largest ratio 85.2316 <= C = 85.3184): OK
+
+   n        kappa-1 (ours)   kappa-1 (AJM T=I)  local exp ours  local exp AJM
+10^20          0.0344084           0.284984        0.205446       0.194352
+10^40         2.53287e-6         7.08275e-5        0.209388       0.179465
+10^80        8.56881e-15        4.06055e-12        0.213355       0.182095
+10^160       5.84765e-32        9.46419e-27        0.215364       0.183432
+10^320       1.62159e-66        3.64064e-56        0.216376       0.184106
+10^640      7.41984e-136       3.81202e-115        0.216883       0.184444
+10^1280     9.24019e-275       2.95631e-233        0.217137       0.184613
+10^2560     8.52233e-553       1.25748e-469        0.217264       0.184698
+at n = 10^20000: local exponents 0.21737502 (5/23 = 0.2173913), 0.18477175 (17/92 = 0.18478261)
+local exponents converge to 5/23 (ours) and 17/92 (AJM): OK
